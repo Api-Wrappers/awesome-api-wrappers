@@ -70,11 +70,10 @@ criteria for every project.
 
 | Name | API | Package link | GitHub link | Notes |
 | --- | --- | --- | --- | --- |
-| api-core | Shared HTTP runtime | [npm](https://www.npmjs.com/package/@api-wrappers/api-core) | [GitHub](https://github.com/Api-Wrappers/api-core) | Shared request runtime with retries, timeouts, auth helpers, plugins, caching, rate limiting, GraphQL, and custom transports. |
-| anilist-wrapper | AniList | [npm](https://www.npmjs.com/package/@api-wrappers/anilist-wrapper) | [GitHub](https://github.com/Api-Wrappers/anilist-wrapper) | Typed GraphQL workflows for anime, manga, users, staff, characters, and media lists. |
-| igdb-wrapper | IGDB | [npm](https://www.npmjs.com/package/@api-wrappers/igdb-wrapper) | [GitHub](https://github.com/Api-Wrappers/igdb-wrapper) | Type-safe APICalypse queries, OAuth helpers, pagination, and image URL utilities. |
-| tmdb-wrapper | TMDB | [npm](https://www.npmjs.com/package/@api-wrappers/tmdb-wrapper) | [GitHub](https://github.com/Api-Wrappers/tmdb-wrapper) | Typed movie, TV, search, discover, watch-provider, session, and image workflows. |
-| trakt-wrapper | Trakt | [npm](https://www.npmjs.com/package/@api-wrappers/trakt-wrapper) | [GitHub](https://github.com/Api-Wrappers/trakt-wrapper) | Typed watchlists, history, ratings, scrobbling, OAuth, sync workflows, and pagination. |
+| api-core | Shared HTTP runtime | [npm](https://www.npmjs.com/package/@api-wrappers/api-core) | [GitHub](https://github.com/Api-Wrappers/api-core) | HTTP runtime for building typed API clients, with plugins, retries, caching, rate limits, and GraphQL. |
+| anilist-wrapper | AniList | [npm](https://www.npmjs.com/package/@api-wrappers/anilist-wrapper) | [GitHub](https://github.com/Api-Wrappers/anilist-wrapper) | Typed client for anime, manga, characters, and user lists, plus raw GraphQL, with rate limits handled. |
+| igdb-wrapper | IGDB | [npm](https://www.npmjs.com/package/@api-wrappers/igdb-wrapper) | [GitHub](https://github.com/Api-Wrappers/igdb-wrapper) | Type-safe query builder for APICalypse, with Twitch login, rate limits, pagination, and image helpers. |
+| tmdb-wrapper | TMDB | [npm](https://www.npmjs.com/package/@api-wrappers/tmdb-wrapper) | [GitHub](https://github.com/Api-Wrappers/tmdb-wrapper) | Typed client for the whole v3 API, with related data in one request, pagination, and image helpers. |
 
 ---
 
@@ -109,22 +108,21 @@ criteria for every project.
 | --- | --- | --- | --- | --- | --- | --- |
 | spotify-web-api-ts-sdk | Spotify Web API | TypeScript | Official | [npm](https://www.npmjs.com/package/@spotify/web-api-ts-sdk) | [GitHub](https://github.com/spotify/spotify-web-api-ts-sdk) | Official TypeScript SDK for Spotify catalog, playback, playlist, and user APIs. |
 | spotipy | Spotify Web API | Python | Community | [PyPI](https://pypi.org/project/spotipy/) | [GitHub](https://github.com/spotipy-dev/spotipy) | Lightweight Python client for Spotify endpoints and OAuth flows. |
-| tmdb-wrapper | TMDB | TypeScript | Community | [npm](https://www.npmjs.com/package/@api-wrappers/tmdb-wrapper) | [GitHub](https://github.com/Api-Wrappers/tmdb-wrapper) | Typed TMDB v3 client for movies, TV, search, discover, images, and sessions. |
-| trakt-wrapper | Trakt | TypeScript | Community | [npm](https://www.npmjs.com/package/@api-wrappers/trakt-wrapper) | [GitHub](https://github.com/Api-Wrappers/trakt-wrapper) | Typed Trakt client for watchlists, history, ratings, scrobbling, OAuth, sync, and pagination. |
+| tmdb-wrapper | TMDB | TypeScript | Community | [npm](https://www.npmjs.com/package/@api-wrappers/tmdb-wrapper) | [GitHub](https://github.com/Api-Wrappers/tmdb-wrapper) | Typed client for the whole v3 API, with related data in one request, pagination, and image helpers. |
 
 ### Gaming
 
 | Name | API | Language | Official / community | Package link | GitHub link | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | helix | Twitch Helix | Go | Community | [pkg.go.dev](https://pkg.go.dev/github.com/nicklaw5/helix/v2) | [GitHub](https://github.com/nicklaw5/helix) | Go client for Twitch Helix endpoints, EventSub verification, and OAuth tokens. |
-| igdb-wrapper | IGDB | TypeScript | Community | [npm](https://www.npmjs.com/package/@api-wrappers/igdb-wrapper) | [GitHub](https://github.com/Api-Wrappers/igdb-wrapper) | Type-safe APICalypse queries, OAuth helpers, pagination, and image utilities. |
+| igdb-wrapper | IGDB | TypeScript | Community | [npm](https://www.npmjs.com/package/@api-wrappers/igdb-wrapper) | [GitHub](https://github.com/Api-Wrappers/igdb-wrapper) | Type-safe query builder for APICalypse, with Twitch login, rate limits, pagination, and image helpers. |
 | twurple | Twitch | TypeScript | Community | [npm](https://www.npmjs.com/package/@twurple/api) | [GitHub](https://github.com/twurple/twurple) | Twitch library covering Helix, EventSub, chat, auth, and PubSub packages. |
 
 ### Anime / Manga
 
 | Name | API | Language | Official / community | Package link | GitHub link | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| anilist-wrapper | AniList | TypeScript | Community | [npm](https://www.npmjs.com/package/@api-wrappers/anilist-wrapper) | [GitHub](https://github.com/Api-Wrappers/anilist-wrapper) | Typed GraphQL client for anime, manga, users, staff, characters, and lists. |
+| anilist-wrapper | AniList | TypeScript | Community | [npm](https://www.npmjs.com/package/@api-wrappers/anilist-wrapper) | [GitHub](https://github.com/Api-Wrappers/anilist-wrapper) | Typed client for anime, manga, characters, and user lists, plus raw GraphQL, with rate limits handled. |
 | AnilistPython | AniList | Python | Community | [PyPI](https://pypi.org/project/AnilistPython/) | [GitHub](https://github.com/ReZeroE/AnilistPython) | Python library for AniList GraphQL queries and media lookups. |
 
 ### Social
